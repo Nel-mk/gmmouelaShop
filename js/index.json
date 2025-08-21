@@ -1,0 +1,18 @@
+[
+    {
+        "type":"Standard",
+        "prix":50
+    }
+
+    ,
+    {
+        "type":"VIP",
+        "prix":100
+    }
+    ,
+    {
+        "nombrePlacesTypeStandard":100,
+        "nombrePlacesTypeVIP":50
+    }
+
+]
